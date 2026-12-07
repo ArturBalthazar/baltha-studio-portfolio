@@ -94,7 +94,7 @@ const PROJECT_SECTIONS = {
     "Nescafé Dolce Gusto",
   ],
   petwheels: [
-    "Business Model",
+    "3D Customizer",
     "Patent",
     "In the news",
     "Problem",
@@ -2056,48 +2056,14 @@ const PROJECT_PAGES = {
         <figure class="pw-cover-vid"><video src="assets/petwheels/cover2.mp4" autoplay loop muted playsinline preload="auto"></video></figure>
       </div>
 
-      <!-- ===== Business Model ===== -->
+      <!-- ===== 3D Customizer ===== -->
       <section class="pw-section">
         <div class="pw-section-head">
-          <h2 class="pw-section-title">Business Model</h2>
+          <h2 class="pw-section-title">3D Customizer</h2>
           <a class="pw-btn" href="https://petwheels.io" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18z"/></svg>
             <span>petwheels.io</span>
           </a>
-        </div>
-        <div class="pw-bm">
-          <p class="pw-text">
-            The promise behind Petwheels is to make mass customization of wheelchairs
-            for dogs possible, letting anyone get a custom wheelchair as easily and
-            quickly as buying a pre-built one online. The hard part was always doing
-            that reliably at scale,
-            building a platform that generates a correct CAD model every time,
-            without someone having to step in and fix it by hand. When I graduated in
-            2022, a platform like that meant a lot of money and people, more than I
-            was ready to commit to back then. In that context, the coming of AI was
-            the game changer. As the AI models kept getting better, I was able to
-            rebuild the wheelchair, originally made in Fusion 360, as a code-first
-            design using existing CAD libraries.
-          </p>
-          <div class="pw-bm-row">
-            <figure>
-              <video src="assets/petwheels/pethweels-cadQuery.mp4" autoplay loop muted playsinline preload="auto"></video>
-            </figure>
-            <figure>
-              <img src="assets/petwheels/wheelchairs.jpg" alt="A batch of finished Petwheels wheelchairs in different colors and sizes" loading="lazy" />
-            </figure>
-          </div>
-          <p class="pw-text">
-            Now, users can enter a few measurements, preview an approximate version
-            of the wheelchair in the browser (a polygonal model running in
-            Babylon.js), and click to generate the real CAD design on the spot.
-            Instead of a full CAD program running in the cloud, which is expensive and
-            more prone to errors, the model is built at scale and reliably, with no
-            human intervention and with STL files ready for print. From there,
-            customers choose how they get their chair: order it 3D-printed on demand
-            and delivered assembled, or buy the STL files and print it themselves.
-            That is what made Petwheels possible as a real online service.
-          </p>
         </div>
         <!-- Interactive 3D customizer (isolated in its own document) -->
         <div class="pw-frame">
